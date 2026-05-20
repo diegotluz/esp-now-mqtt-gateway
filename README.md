@@ -17,6 +17,8 @@ Monitoramento **passivo e externo** usando sensores de corrente não-invasivos (
 
 > 📐 [Baixar diagrama editável (.excalidraw)](docs/arquitetura.excalidraw) — abra em [excalidraw.com](https://excalidraw.com)
 
+![Arquitetura](docs/arquitetura.svg)
+
 ```
                     REDE SEGREGADA                    │         REDE CORPORATIVA
                     (automação)                      │

@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 650" font-family="Arial, sans-serif" font-size="13">
+  <!-- Background -->
+  <rect width="900" height="650" fill="#ffffff"/>
+  
+  <!-- Divider -->
+  <line x1="420" y1="30" x2="420" y2="620" stroke="#868e96" stroke-dasharray="8,4" stroke-width="2"/>
+  
+  <!-- Labels -->
+  <text x="180" y="25" font-size="14" font-weight="bold" text-anchor="middle" fill="#495057">REDE SEGREGADA (automação)</text>
+  <text x="660" y="25" font-size="14" font-weight="bold" text-anchor="middle" fill="#495057">REDE CORPORATIVA</text>
+  
+  <!-- Equipamento Robótico -->
+  <rect x="80" y="50" width="200" height="60" rx="8" fill="#ffc9c9" stroke="#e03131" stroke-width="2"/>
+  <text x="180" y="75" text-anchor="middle" font-weight="bold">Equipamento</text>
+  <text x="180" y="95" text-anchor="middle">Robótico</text>
+  
+  <!-- Arrow equip -> SCT -->
+  <line x1="180" y1="110" x2="180" y2="150" stroke="#1e1e1e" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="250" y="135" fill="#666" font-size="11">cabo de energia</text>
+  
+  <!-- SCT-013 -->
+  <rect x="110" y="155" width="140" height="50" rx="8" fill="#b2f2bb" stroke="#2f9e44" stroke-width="2"/>
+  <text x="180" y="177" text-anchor="middle" font-weight="bold">SCT-013</text>
+  <text x="180" y="195" text-anchor="middle" font-size="11">sensor não-invasivo</text>
+  
+  <!-- Arrow SCT -> ESP32 Sensor -->
+  <line x1="180" y1="205" x2="180" y2="250" stroke="#1e1e1e" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="250" y="232" fill="#666" font-size="11">sinal analógico</text>
+  
+  <!-- ESP32 Sensor -->
+  <rect x="60" y="255" width="240" height="130" rx="8" fill="#a5d8ff" stroke="#1971c2" stroke-width="2"/>
+  <text x="180" y="280" text-anchor="middle" font-weight="bold" font-size="14">ESP32 SENSOR</text>
+  <text x="180" y="300" text-anchor="middle" font-size="11" fill="#666">(espnow_only/)</text>
+  <text x="90" y="325" font-size="12">• Lê corrente (GPIO 34)</text>
+  <text x="90" y="345" font-size="12">• Calcula RMS</text>
+  <text x="90" y="365" font-size="12">• Envia JSON via ESP-NOW</text>
+  
+  <!-- ESP-NOW Arrow -->
+  <line x1="300" y1="320" x2="460" y2="320" stroke="#e03131" stroke-width="3" marker-end="url(#redarrow)"/>
+  <rect x="320" y="290" width="120" height="20" rx="4" fill="#fff5f5" stroke="#e03131"/>
+  <text x="380" y="304" text-anchor="middle" fill="#e03131" font-size="11" font-weight="bold">ESP-NOW</text>
+  <text x="380" y="340" text-anchor="middle" fill="#666" font-size="10">rádio 2.4GHz direto</text>
+  
+  <!-- ESP32 Gateway -->
+  <rect x="460" y="255" width="240" height="130" rx="8" fill="#ffec99" stroke="#f08c00" stroke-width="2"/>
+  <text x="580" y="280" text-anchor="middle" font-weight="bold" font-size="14">ESP32 GATEWAY</text>
+  <text x="580" y="300" text-anchor="middle" font-size="11" fill="#666">(espnow_wifi/)</text>
+  <text x="490" y="325" font-size="12">• Recebe ESP-NOW</text>
+  <text x="490" y="345" font-size="12">• Conecta WiFi</text>
+  <text x="490" y="365" font-size="12">• Publica MQTT</text>
+  <text x="490" y="385" font-size="12">• Buffer offline (NVS)</text>
+  
+  <!-- Arrow Gateway -> MQTT -->
+  <line x1="580" y1="385" x2="580" y2="430" stroke="#1e1e1e" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="620" y="415" fill="#666" font-size="11">WiFi</text>
+  
+  <!-- MQTT Broker -->
+  <rect x="480" y="435" width="200" height="60" rx="8" fill="#d0bfff" stroke="#7048e8" stroke-width="2"/>
+  <text x="580" y="462" text-anchor="middle" font-weight="bold">MQTT Broker</text>
+  <text x="580" y="482" text-anchor="middle" font-size="11">(Mosquitto)</text>
+  
+  <!-- Arrow MQTT -> Zabbix -->
+  <line x1="580" y1="495" x2="580" y2="540" stroke="#1e1e1e" stroke-width="2" marker-end="url(#arrow)"/>
+  
+  <!-- Zabbix -->
+  <rect x="480" y="545" width="200" height="60" rx="8" fill="#ffd8a8" stroke="#e8590c" stroke-width="2"/>
+  <text x="580" y="580" text-anchor="middle" font-weight="bold" font-size="14">Zabbix</text>
+  
+  <!-- Arrow markers -->
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#1e1e1e"/>
+    </marker>
+    <marker id="redarrow" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#e03131"/>
+    </marker>
+  </defs>
+</svg>
