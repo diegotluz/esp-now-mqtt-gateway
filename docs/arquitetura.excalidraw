@@ -1,0 +1,158 @@
+{
+  "type": "excalidraw",
+  "version": 2,
+  "source": "https://excalidraw.com",
+  "elements": [
+    {
+      "type": "rectangle",
+      "x": 50,
+      "y": 200,
+      "width": 200,
+      "height": 120,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "#ffc9c9",
+      "fillStyle": "solid",
+      "id": "equip",
+      "label": { "text": "Equipamento\nRobótico" }
+    },
+    {
+      "type": "rectangle",
+      "x": 50,
+      "y": 400,
+      "width": 200,
+      "height": 80,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "#b2f2bb",
+      "fillStyle": "solid",
+      "id": "sct",
+      "label": { "text": "SCT-013\n(sensor de corrente)" }
+    },
+    {
+      "type": "rectangle",
+      "x": 50,
+      "y": 550,
+      "width": 200,
+      "height": 120,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "#a5d8ff",
+      "fillStyle": "solid",
+      "id": "sensor",
+      "label": { "text": "ESP32 SENSOR\n(espnow_only/)\n\n• Lê corrente\n• Calcula RMS\n• Envia JSON" }
+    },
+    {
+      "type": "rectangle",
+      "x": 500,
+      "y": 550,
+      "width": 200,
+      "height": 120,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "#ffec99",
+      "fillStyle": "solid",
+      "id": "gateway",
+      "label": { "text": "ESP32 GATEWAY\n(espnow_wifi/)\n\n• Recebe ESP-NOW\n• Conecta WiFi\n• Publica MQTT\n• Buffer offline" }
+    },
+    {
+      "type": "rectangle",
+      "x": 500,
+      "y": 750,
+      "width": 200,
+      "height": 80,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "#d0bfff",
+      "fillStyle": "solid",
+      "id": "mqtt",
+      "label": { "text": "MQTT Broker\n(Mosquitto)" }
+    },
+    {
+      "type": "rectangle",
+      "x": 500,
+      "y": 900,
+      "width": 200,
+      "height": 80,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "#ffd8a8",
+      "fillStyle": "solid",
+      "id": "zabbix",
+      "label": { "text": "Zabbix" }
+    },
+    {
+      "type": "arrow",
+      "x": 150,
+      "y": 320,
+      "width": 0,
+      "height": 60,
+      "strokeColor": "#1e1e1e",
+      "id": "arr1",
+      "label": { "text": "cabo de energia" }
+    },
+    {
+      "type": "arrow",
+      "x": 150,
+      "y": 480,
+      "width": 0,
+      "height": 50,
+      "strokeColor": "#1e1e1e",
+      "id": "arr2",
+      "label": { "text": "sinal analógico" }
+    },
+    {
+      "type": "arrow",
+      "x": 260,
+      "y": 610,
+      "width": 220,
+      "height": 0,
+      "strokeColor": "#e03131",
+      "strokeWidth": 2,
+      "id": "arr3",
+      "label": { "text": "ESP-NOW\n(rádio 2.4GHz)" }
+    },
+    {
+      "type": "arrow",
+      "x": 600,
+      "y": 680,
+      "width": 0,
+      "height": 50,
+      "strokeColor": "#1e1e1e",
+      "id": "arr4",
+      "label": { "text": "WiFi" }
+    },
+    {
+      "type": "arrow",
+      "x": 600,
+      "y": 840,
+      "width": 0,
+      "height": 40,
+      "strokeColor": "#1e1e1e",
+      "id": "arr5"
+    },
+    {
+      "type": "line",
+      "x": 350,
+      "y": 100,
+      "width": 0,
+      "height": 900,
+      "strokeColor": "#868e96",
+      "strokeStyle": "dashed",
+      "id": "divider"
+    },
+    {
+      "type": "text",
+      "x": 100,
+      "y": 80,
+      "text": "REDE SEGREGADA\n(automação)",
+      "fontSize": 16,
+      "id": "label1"
+    },
+    {
+      "type": "text",
+      "x": 500,
+      "y": 80,
+      "text": "REDE CORPORATIVA",
+      "fontSize": 16,
+      "id": "label2"
+    }
+  ],
+  "appState": {
+    "viewBackgroundColor": "#ffffff"
+  }
+}
