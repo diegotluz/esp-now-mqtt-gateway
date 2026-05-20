@@ -15,7 +15,7 @@ Monitoramento **passivo e externo** usando sensores de corrente não-invasivos (
 
 ## Arquitetura
 
-> 📐 [Abrir diagrama no Excalidraw](https://excalidraw.com/#json=https://raw.githubusercontent.com/diegotluz/esp-now-mqtt-gateway/main/docs/arquitetura.excalidraw)
+> 📐 [Baixar diagrama editável (.excalidraw)](docs/arquitetura.excalidraw) — abra em [excalidraw.com](https://excalidraw.com)
 
 ```
                     REDE SEGREGADA                    │         REDE CORPORATIVA
